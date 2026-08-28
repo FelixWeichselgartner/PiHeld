@@ -1,3 +1,5 @@
+
+
 # PiHeld
 
 This project is the first Raspberry Pi based handheld console to include a GameBoy cartridge reader.
@@ -31,7 +33,7 @@ TODO: Here include information needed for developers.
 
 ## License
 
-This project is completely open source, as we want everybody to be able to build their own PiHeld. Check out the `License.md` file to get further information on licensing.
+This project is completely open source, as we want everybody to be able to build their own PiHeld. Check out the `LICENSE.md` file to get further information on licensing.
 
 ## Split-off projects
 
